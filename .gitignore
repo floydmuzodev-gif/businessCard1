@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyBio</title>
+    <link rel="stylesheet" href="bio18.css">
+</head>
+<body>
+    <div class="f-div border-red">
+        <div class="img-div border-red">
+             <img class="img1" src="/Css18/Lucid_Origin_A_hyperrealistic_cinematic_portrait_of_Marcus_Hol_2.jpg" alt="ninja">
+        </div>
+      <div class="ot-div border-red ">
+        <h3>ZED-OPS </h3>
+        <p>Frontend Developer </p>
+        <h4>LUSAKA, Zambia</h4>
+      </div>
+    </div>
+</body>
+</html>
+.m-div{
+    display: flex ;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox2</title>
+</head>
+<link rel="stylesheet" href="flexbox2.css">
+<body>
+
+<h1>Upgrade to pro</h1>
+<div class="m-div">
+         
+  <div i-div1>
+    <h2>For individuals</h2>
+        <ul>
+            <li>1gb</li>
+            <li>No support</li>
+        </ul>
+    <button>Buy now</button>
+  </div>
+  <div class="i-div2">
+    <h2>For Enterprise </h2>
+        <ul>
+           <li>10gb</li>
+           <li>Priority support</li>
+        </ul>
+    <button>Contact us</button>
+  </div>
+</div>
+    
+</body>
+
+</html>
+body {
+margin: 20px;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+
+
+.img1{
+width: 200px;
+}
+
+.f-div{
+    justify-content: space-around;
+    margin: 0px auto;
+    width: 400px;
+    padding: 20px;
+    background-color: #8ae6d6;
+    display: flex;
+    border-bottom:#fb89ff solid 6px;
+    box-shadow: black 10px ;
+    
+} 
+.ot-div{
+    text-align:center;
+}
+
+/*CH code*/
+h3:hover{
+    background-color: #f70eff48;
+}
